@@ -1,0 +1,33 @@
+# Batch inputs and source product images
+/输入/
+
+# Generated assets, databases, backups, and logs
+/输出/
+/数据库/
+/版本备份/
+/运行日志/
+/标题文案/
+/.codex-spreadsheet-*/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

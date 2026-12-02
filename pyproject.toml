@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mexico-product-imaging"
+version = "0.1.0"
+description = "墨西哥电商商品图本地批次处理流程"
+requires-python = ">=3.11"
+dependencies = [
+  "openpyxl>=3.1",
+  "Pillow>=10.0",
+]
+
+[project.scripts]
+product-imaging = "mexico_product_imaging.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
